@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Lassi Ghar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+     <!-- Navigation -->
+     <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="brand">
+                <div class="brand-logo"><img src="Apple Watch 41mm - 1.jpg" alt=""></div>
+                <div class="brand-text">
+                    <div class="brand-name">Lassi Ghar</div>
+                    <div class="brand-tagline">Bhagawati Ram Foods</div>
+                </div>
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Shop</a></li>
+                <li><a href="owner.html">About Owner</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Take a visual journey through Lassi Ghar</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="shop">Shop Interior</button>
+                <button class="filter-btn" data-filter="preparation">Preparation</button>
+                <button class="filter-btn" data-filter="dishes">Our Dishes</button>
+                <button class="filter-btn" data-filter="customers">Customers</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Shop Interior Images -->
+                <div class="gallery-item" data-category="shop">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-store"></i>
+                            <p>Shop Front View</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Our Charming Shop Front</h3>
+                        <p>Traditional design with modern hygiene standards</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="shop">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-chair"></i>
+                            <p>Sitting Area</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Comfortable Seating</h3>
+                        <p>Spacious and clean seating for our guests</p>
+                    </div>
+                </div>
+
+                <!-- Preparation Images -->
+                <div class="gallery-item" data-category="preparation">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-blender"></i>
+                            <p>Traditional Churning</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Hand-Churning Process</h3>
+                        <p>Using traditional wooden mathani for perfect texture</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="preparation">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-apple-alt"></i>
+                            <p>Fresh Ingredients</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Fresh Ingredient Selection</h3>
+                        <p>Daily selection of fresh fruits and dairy</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="preparation">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-hand-sparkles"></i>
+                            <p>Hygiene Standards</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Hygiene First</h3>
+                        <p>Strict cleanliness protocols in our kitchen</p>
+                    </div>
+                </div>
+
+                <!-- Dishes Images -->
+                <div class="gallery-item" data-category="dishes">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-glass-whiskey"></i>
+                            <p>Sweet Lassi</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Classic Sweet Lassi</h3>
+                        <p>Our signature drink served in traditional glasses</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-glass-whiskey"></i>
+                            <p>Mango Lassi</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Seasonal Mango Lassi</h3>
+                        <p>Made with fresh Alphonso mango pulp</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-glass-whiskey"></i>
+                            <p>Dry Fruit Lassi</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Premium Dry Fruit Lassi</h3>
+                        <p>Loaded with almonds, pistachios, and saffron</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-utensils"></i>
+                            <p>Food Items</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Complementary Snacks</h3>
+                        <p>Fresh samosas and pakoras served hot</p>
+                    </div>
+                </div>
+
+                <!-- Customers Images -->
+                <div class="gallery-item" data-category="customers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-users"></i>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Our Regular Customers</h3>
+                        <p>Families who have been visiting for generations</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="customers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-smile"></i>
+                            <p>Customer Smiles</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>The Joy We Serve</h3>
+                        <p>Nothing makes us happier than satisfied customers</p>
+                    </div>
+                </div>
+
+                <!-- Events Images -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-award"></i>
+                            <p>Award Ceremony</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Award Recognition</h3>
+                        <p>Receiving "Best Traditional Beverage" award 2010</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image">
+                        <div class="image-placeholder large">
+                            <i class="fas fa-calendar-alt"></i>
+                            <p>Festival Special</p>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Holi Celebrations</h3>
+                        <p>Special Thandai Lassi during Holi festival</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Carousel Modal -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-image">
+                <div class="image-placeholder extra-large">
+                    <i class="fas fa-image"></i>
+                    <p>Enlarged Image View</p>
+                </div>
+            </div>
+            <div class="modal-caption">
+                <h3 id="modalTitle">Image Title</h3>
+                <p id="modalDescription">Image description goes here</p>
+            </div>
+            <div class="modal-nav">
+                <button class="nav-btn prev-btn"><i class="fas fa-chevron-left"></i> Previous</button>
+                <button class="nav-btn next-btn">Next <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Photo Story -->
+    <section class="photo-story">
+        <div class="container">
+            <h2 class="section-title">A Visual Story of Lassi Ghar</h2>
+            <div class="story-timeline">
+                <div class="story-item">
+                    <div class="story-year">1995</div>
+                    <div class="story-content">
+                        <h3>The Humble Beginning</h3>
+                        <p>Started as a small roadside stall with just one variety of lassi</p>
+                    </div>
+                </div>
+                <div class="story-item">
+                    <div class="story-year">2000</div>
+                    <div class="story-content">
+                        <h3>First Shop Opening</h3>
+                        <p>Moved to a proper shop location with seating arrangement</p>
+                    </div>
+                </div>
+                <div class="story-item">
+                    <div class="story-year">2010</div>
+                    <div class="story-content">
+                        <h3>Award Recognition</h3>
+                        <p>Received first award for "Best Traditional Beverage"</p>
+                    </div>
+                </div>
+                <div class="story-item">
+                    <div class="story-year">2015</div>
+                    <div class="story-content">
+                        <h3>Expanded Menu</h3>
+                        <p>Introduced 10+ varieties of lassi and complementary snacks</p>
+                    </div>
+                </div>
+                <div class="story-item">
+                    <div class="story-year">2023</div>
+                    <div class="story-content">
+                        <h3>Present Day</h3>
+                        <p>Serving 500+ customers daily with 15+ lassi varieties</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-glass-whiskey"></i>
+                    <span>Lassi Ghar</span>
+                </div>
+                <p class="footer-tagline">Authentic Taste of Traditional Lassi Since 1995</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a> | 
+                    <a href="about.html">About</a> | 
+                    <a href="menu.html">Menu</a> | 
+                    <a href="contact.html">Contact</a>
+                </div>
+                <p class="copyright">© 2023 Lassi Ghar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Gallery filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    // Show/hide gallery items based on filter
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 10);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            // Modal functionality
+            const modal = document.getElementById('imageModal');
+            const closeModal = document.querySelector('.close-modal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalDescription = document.getElementById('modalDescription');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            
+            // Open modal when gallery item is clicked
+            galleryItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const title = this.querySelector('h3').textContent;
+                    const description = this.querySelector('p').textContent;
+                    
+                    modalTitle.textContent = title;
+                    modalDescription.textContent = description;
+                    modal.style.display = 'block';
+                });
+            });
+            
+            // Close modal
+            closeModal.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+            
+            // Navigation buttons (simplified version)
+            prevBtn.addEventListener('click', function() {
+                alert('Previous image feature would be implemented with actual images');
+            });
+            
+            nextBtn.addEventListener('click', function() {
+                alert('Next image feature would be implemented with actual images');
+            });
+        });
+    </script>
+</body>
+</html>

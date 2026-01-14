@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews - Lassi Ghar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="brand">
+                <div class="brand-logo"><img src="Apple Watch 41mm - 1.jpg" alt=""></div>
+                <div class="brand-text">
+                    <div class="brand-name">Lassi Ghar</div>
+                    <div class="brand-tagline">Bhagawati Ram Foods</div>
+                </div>
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Shop</a></li>
+                <li><a href="owner.html">About Owner</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Customer Reviews</h1>
+            <p>See what our customers say about their experience</p>
+        </div>
+    </section>
+
+    <!-- Reviews Stats -->
+    <section class="reviews-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">4.8</div>
+                    <div class="stat-label">Average Rating</div>
+                    <div class="stat-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2,500+</div>
+                    <div class="stat-label">Reviews</div>
+                    <div class="stat-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Would Recommend</div>
+                    <div class="stat-icon">
+                        <i class="fas fa-thumbs-up"></i>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">28</div>
+                    <div class="stat-label">Years Serving</div>
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Display -->
+    <section class="reviews-display">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            
+            <div class="reviews-slider">
+                <div class="reviews-container" id="reviewsContainer">
+                    <!-- Reviews will be dynamically loaded here -->
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn next-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Review Form -->
+            <div class="review-form-container">
+                <h2 class="section-title">Share Your Experience</h2>
+                <form id="reviewForm" class="review-form">
+                    <div class="form-group">
+                        <label for="reviewerName">Your Name *</label>
+                        <input type="text" id="reviewerName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewerEmail">Your Email</label>
+                        <input type="email" id="reviewerEmail">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Your Rating *</label>
+                        <div class="star-rating">
+                            <span class="star" data-value="1"><i class="far fa-star"></i></span>
+                            <span class="star" data-value="2"><i class="far fa-star"></i></span>
+                            <span class="star" data-value="3"><i class="far fa-star"></i></span>
+                            <span class="star" data-value="4"><i class="far fa-star"></i></span>
+                            <span class="star" data-value="5"><i class="far fa-star"></i></span>
+                        </div>
+                        <input type="hidden" id="ratingValue" value="0" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewTitle">Review Title</label>
+                        <input type="text" id="reviewTitle" placeholder="e.g., Best Lassi in Town!">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewMessage">Your Review *</label>
+                        <textarea id="reviewMessage" rows="5" required placeholder="Share your experience with us..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewDish">What did you try?</label>
+                        <select id="reviewDish">
+                            <option value="">Select an item</option>
+                            <option value="sweet-lassi">Sweet Lassi</option>
+                            <option value="mango-lassi">Mango Lassi</option>
+                            <option value="dryfruit-lassi">Dry Fruit Lassi</option>
+                            <option value="salted-lassi">Salted Lassi</option>
+                            <option value="rose-lassi">Rose Lassi</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Submit Review
+                    </button>
+                    
+                    <p class="form-note">* Required fields. Your review will be displayed after moderation.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="reviews-faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> How are reviews moderated?</h3>
+                    <p>All reviews are manually checked within 24 hours to ensure authenticity and appropriateness before being published.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Can I edit my review?</h3>
+                    <p>Currently, reviews cannot be edited after submission. Please contact us if you need to make changes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Do you respond to reviews?</h3>
+                    <p>Yes! We read and respond to every review. The owner personally replies to many customer reviews.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Are negative reviews published?</h3>
+                    <p>We publish all genuine reviews, including constructive criticism, as it helps us improve our service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-glass-whiskey"></i>
+                    <span>Lassi Ghar</span>
+                </div>
+                <p class="footer-tagline">Authentic Taste of Traditional Lassi Since 1995</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a> | 
+                    <a href="about.html">About</a> | 
+                    <a href="menu.html">Menu</a> | 
+                    <a href="contact.html">Contact</a>
+                </div>
+                <p class="copyright">© 2023 Lassi Ghar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Sample reviews data
+        const reviewsData = [
+            {
+                id: 1,
+                name: "Rahul Sharma",
+                rating: 5,
+                date: "2023-10-15",
+                title: "Best Lassi in Delhi!",
+                message: "I've been coming to Lassi Ghar for 10 years and the quality has never dropped. Their sweet lassi is exactly how my grandmother used to make it. The owner remembers regular customers by name, which makes the experience even more special.",
+                dish: "Sweet Lassi",
+                verified: true
+            },
+            {
+                id: 2,
+                name: "Priya Patel",
+                rating: 5,
+                date: "2023-10-10",
+                title: "Mango Lassi to die for!",
+                message: "During mango season, this place is heaven. The mango lassi is made with real Alphonso mangoes, not syrup. You can taste the difference. Worth every penny!",
+                dish: "Mango Lassi",
+                verified: true
+            },
+            {
+                id: 3,
+                name: "Amit Kumar",
+                rating: 4,
+                date: "2023-10-05",
+                title: "Authentic taste",
+                message: "Great traditional taste. The salted lassi with mint is perfect for digestion after a heavy meal. The only suggestion would be to have more seating during peak hours.",
+                dish: "Salted Lassi",
+                verified: false
+            },
+            {
+                id: 4,
+                name: "Sunita Mehta",
+                rating: 5,
+                date: "2023-09-28",
+                title: "Family favorite for generations",
+                message: "My father used to bring me here as a child, now I bring my grandchildren. Three generations of our family have enjoyed their lassi. That says everything about their consistency and quality.",
+                dish: "Dry Fruit Lassi",
+                verified: true
+            },
+            {
+                id: 5,
+                name: "Vikram Singh",
+                rating: 5,
+                date: "2023-09-20",
+                title: "Worth the wait in queue",
+                message: "Yes, there's often a queue, but it moves fast and the lassi is absolutely worth waiting for. The rose lassi is my personal favorite - not too sweet, just perfect.",
+                dish: "Rose Lassi",
+                verified: true
+            },
+            {
+                id: 6,
+                name: "Neha Gupta",
+                rating: 4,
+                date: "2023-09-15",
+                title: "Great but crowded",
+                message: "The lassi is excellent, especially the dry fruit version. The only downside is it gets very crowded on weekends. Maybe they could consider expanding!",
+                dish: "Dry Fruit Lassi",
+                verified: false
+            }
+        ];
+
+        // Star rating functionality
+        const stars = document.querySelectorAll('.star');
+        const ratingValue = document.getElementById('ratingValue');
+        
+        stars.forEach(star => {
+            star.addEventListener('click', function() {
+                const value = parseInt(this.getAttribute('data-value'));
+                ratingValue.value = value;
+                
+                stars.forEach(s => {
+                    const sValue = parseInt(s.getAttribute('data-value'));
+                    if (sValue <= value) {
+                        s.innerHTML = '<i class="fas fa-star"></i>';
+                    } else {
+                        s.innerHTML = '<i class="far fa-star"></i>';
+                    }
+                });
+            });
+            
+            // Hover effect
+            star.addEventListener('mouseover', function() {
+                const value = parseInt(this.getAttribute('data-value'));
+                
+                stars.forEach(s => {
+                    const sValue = parseInt(s.getAttribute('data-value'));
+                    if (sValue <= value) {
+                        s.innerHTML = '<i class="fas fa-star"></i>';
+                    } else {
+                        s.innerHTML = '<i class="far fa-star"></i>';
+                    }
+                });
+            });
+            
+            star.addEventListener('mouseout', function() {
+                const currentValue = parseInt(ratingValue.value);
+                
+                stars.forEach(s => {
+                    const sValue = parseInt(s.getAttribute('data-value'));
+                    if (sValue <= currentValue) {
+                        s.innerHTML = '<i class="fas fa-star"></i>';
+                    } else {
+                        s.innerHTML = '<i class="far fa-star"></i>';
+                    }
+                });
+            });
+        });
+
+        // Display reviews
+        function displayReviews() {
+            const container = document.getElementById('reviewsContainer');
+            container.innerHTML = '';
+            
+            reviewsData.forEach(review => {
+                const reviewElement = document.createElement('div');
+                reviewElement.className = 'review-card';
+                reviewElement.innerHTML = `
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <h3>${review.name}</h3>
+                            ${review.verified ? '<span class="verified-badge"><i class="fas fa-check-circle"></i> Verified</span>' : ''}
+                        </div>
+                        <div class="review-stars">
+                            ${'<i class="fas fa-star"></i>'.repeat(review.rating)}
+                            ${review.rating < 5 ? '<i class="far fa-star"></i>'.repeat(5 - review.rating) : ''}
+                        </div>
+                    </div>
+                    <div class="review-title">${review.title}</div>
+                    <p class="review-message">${review.message}</p>
+                    <div class="review-footer">
+                        <span class="review-date"><i class="far fa-calendar"></i> ${review.date}</span>
+                        ${review.dish ? `<span class="review-dish"><i class="fas fa-utensils"></i> ${review.dish}</span>` : ''}
+                    </div>
+                `;
+                container.appendChild(reviewElement);
+            });
+        }
+
+        // Form submission
+        document.getElementById('reviewForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('reviewerName').value;
+            const rating = parseInt(document.getElementById('ratingValue').value);
+            const message = document.getElementById('reviewMessage').value;
+            const title = document.getElementById('reviewTitle').value || 'Great Experience';
+            const dish = document.getElementById('reviewDish').value;
+            
+            if (rating === 0) {
+                alert('Please select a rating');
+                return;
+            }
+            
+            // Create new review object
+            const newReview = {
+                id: reviewsData.length + 1,
+                name: name,
+                rating: rating,
+                date: new Date().toISOString().split('T')[0],
+                title: title,
+                message: message,
+                dish: dish,
+                verified: false
+            };
+            
+            // Add to reviews array
+            reviewsData.unshift(newReview);
+            
+            // Refresh display
+            displayReviews();
+            
+            // Reset form
+            this.reset();
+            ratingValue.value = 0;
+            stars.forEach(star => {
+                star.innerHTML = '<i class="far fa-star"></i>';
+            });
+            
+            // Show success message
+            alert('Thank you for your review! It will be displayed after moderation.');
+        });
+
+        // Slider functionality
+        let currentSlide = 0;
+        const slidesPerView = 3;
+        
+        function updateSlider() {
+            const container = document.getElementById('reviewsContainer');
+            const cards = container.querySelectorAll('.review-card');
+            const cardWidth = cards[0] ? cards[0].offsetWidth + 30 : 350; // Including margin
+            
+            // Move the container
+            container.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+            
+            // Update button states
+            document.getElementById('prevBtn').disabled = currentSlide === 0;
+            document.getElementById('nextBtn').disabled = currentSlide >= reviewsData.length - slidesPerView;
+        }
+        
+        document.getElementById('nextBtn').addEventListener('click', function() {
+            if (currentSlide < reviewsData.length - slidesPerView) {
+                currentSlide++;
+                updateSlider();
+            }
+        });
+        
+        document.getElementById('prevBtn').addEventListener('click', function() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                updateSlider();
+            }
+        });
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            displayReviews();
+            updateSlider();
+            
+            // Update slider on window resize
+            window.addEventListener('resize', updateSlider);
+        });
+    </script>
+</body>
+</html>
